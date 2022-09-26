@@ -1,4 +1,5 @@
-`#!/bin/bash
+```js
+#!/bin/bash
 count=99
 if [ $count -eq 100 ]
 then
@@ -10,7 +11,8 @@ else
   else
   echo "Count is less than 100"
   fi
-fi`
+fi
+```
 
 `#!/bin/bash
 count=99
